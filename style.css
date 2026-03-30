@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background:
+    linear-gradient(rgba(30, 40, 80, 0.18), rgba(30, 40, 80, 0.18)),
+    url(./images/background-image.jpg) no-repeat center / cover;
+  background-attachment: fixed;
+
+  padding: 30px 24px 64px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+  padding: 50px 20px;
+}
+
+.title {
+  font-family: "Playfair Display";
+  font-size: 80px;
+  color: whitesmoke;
+  font-weight: bolder;
+  margin-bottom: 20px;
+  letter-spacing: 10px;
+  text-shadow: 6px 2px 2px black;
+}
+
+.subtitle {
+  font-size: 22px;
+  color: whitesmoke;
+  font-weight: 600;
+  margin-top: 15px;
+  text-shadow: 2px 2px 6px black;
+}
+
+.quote {
+  font-size: 18px;
+  line-height: 1.8;
+  color: white;
+  font-style: italic;
+  max-width: 900px;
+
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+
+  padding: 30px 40px;
+  background: rgba(30, 25, 15, 0.7);
+  border: 2px solid #e4b832;
+  border-radius: 8px;
+  position: relative;
+
+  animation: quoteFloat 4s ease-in-out infinite;
+}
+
+@keyframes quoteFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.cards {
+  max-width: 1440px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 400px));
+  justify-content: center;
+  gap: 36px;
+}
+
+.card {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+  background-color: rgba(230, 235, 245, 0.9);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.profile-picture {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.content {
+  padding: 16px 32px 24px 32px;
+  line-height: 1.5;
+  font-size: 14px;
+  color: #3f3f4f;
+}
+
+.top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.name {
+  font-size: 25px;
+  line-height: 1.2;
+  color: #2e2e3a;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background-color: rgba(160, 170, 200, 0.25);
+  color: #4a4a6a;
+  white-space: nowrap;
+}
+
+.tagline {
+  height: 40px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.65);
+  margin-top: 3px;
+  margin-bottom: 12px;
+}
+
+.about-me {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  height: 60px;
+  margin-bottom: 70px;
+  font-size: 16px;
+  color: #4a4a5f;
+}
+
+.contact p {
+  height: 15px;
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #58586b;
+}
+
+.socials {
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  background-color: #6faed9;
+  box-shadow: 0 4px 12px rgba(111, 174, 217, 0.4);
+  padding: 10px 14px;
+
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 14px;
+
+  transition:
+    transform 0.2 ease,
+    background-color 0.2 ease,
+    color 0.2 ease;
+}
+
+.socials a:hover {
+  background-color: #5a97c8;
+  color: black;
+  transform: translateY(-2px);
+}
+
+/* Character-specific image positioning */
+
+.card.bai .profile-picture {
+  object-position: 0px -120px;
+}
+
+.card.gongsun .profile-picture {
+  object-position: 0px -90px;
+}
+
+.card.song .profile-picture {
+  object-position: 0px -70px;
+}
+
+.card.du .profile-picture {
+  object-position: 0px -120px;
+}
+
+.card.hou .profile-picture {
+  object-position: 0px -55px;
+}
+
+.card.zhou .profile-picture {
+  object-position: 0px -45px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  body {
+    padding: 38px 24px 56px;
+  }
+
+  .header {
+    margin-bottom: 36px;
+  }
+
+  .title {
+    font-size: 42px;
+  }
+
+  .cards {
+    width: 100%;
+    max-width: 850px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .socials {
+    flex: wrap;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  body {
+    padding: 32px 16px 48px;
+  }
+
+  .header {
+    margin-bottom: 28px;
+  }
+
+  .title {
+    font-size: 34px;
+  }
+
+  .cards {
+    width: 100%;
+    max-width: 420px;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .socials {
+    flex: wrap;
+  }
+}
