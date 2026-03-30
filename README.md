@@ -1,6 +1,6 @@
-# HTML/CSS Application
+# HTML & CSS Website
 
-A simple static web project built with HTML and CSS.
+A simple static website built with only HTML and CSS.
 
 ## Project Structure
 
@@ -11,14 +11,7 @@ A simple static web project built with HTML and CSS.
 ## How to Run
 
 1. Open `index.html` directly in your browser.
-2. Or use a local server (recommended for development), for example:
-
-```powershell
-# from the project root
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
+2. Refresh the page after saving changes to see updates.
 
 ## Notes
 
